@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lincoln High School</title>
+<meta name="description" content="Tradition, scholarship, and character since 1954.">
+<meta name="theme-color" content="#1e3a8a">
+<meta property="og:title" content="Lincoln High School">
+<meta property="og:description" content="Tradition, scholarship, and character since 1954.">
+<meta property="og:image" content="https://lincolnhigh.com/logo.svg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "School",
+  "name": "Lincoln High School",
+  "url": "https://lincolnhigh.com",
+  "logo": "https://lincolnhigh.com/logo.svg",
+  "slogan": "Tradition, scholarship, and character since 1954."
+}
+</script>
+<style>
+  :root { --navy: #1e3a8a; --navy-deep: #172a63; --gold: #d97706; --paper: #f8fafc; --ink: #0f172a; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Helvetica Neue', Arial, sans-serif; color: var(--ink); background: var(--paper); }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 18px 7vw; background: var(--navy); }
+  header img.logo { height: 58px; }
+  nav a { color: #e2e8f0; text-decoration: none; margin-left: 26px; font-size: 15px; }
+  .hero { padding: 84px 7vw 64px; background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%); color: #fff; }
+  .hero h1 { font-family: Georgia, serif; font-size: 50px; line-height: 1.12; max-width: 18ch; }
+  .hero p.lede { font-size: 20px; margin: 20px 0 32px; max-width: 56ch; color: #cbd5e1; }
+  .btn { display: inline-block; background: var(--gold); color: #fff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 16px; }
+  .btn.ghost { background: transparent; border: 2px solid #94a3b8; margin-left: 14px; }
+  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding: 64px 7vw; }
+  .pillar { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 30px; box-shadow: 0 8px 24px rgba(23,42,99,.07); }
+  .pillar h3 { font-family: Georgia, serif; color: var(--navy); font-size: 21px; margin-bottom: 10px; }
+  .pillar p { font-size: 15px; line-height: 1.65; color: #475569; }
+  .band { padding: 54px 7vw; background: #fff; border-top: 1px solid #e2e8f0; display: flex; gap: 6vw; }
+  .band div b { display: block; font-size: 38px; color: var(--navy); }
+  .band div span { font-size: 14px; color: #64748b; }
+  footer { padding: 32px 7vw; background: var(--navy-deep); color: #94a3b8; font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  @media (max-width: 800px) { .hero h1 { font-size: 34px; } .pillars { grid-template-columns: 1fr; } .band { flex-wrap: wrap; gap: 26px; } }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="logo.svg" alt="Lincoln High School">
+  <nav><a href="#academics">Academics</a><a href="#athletics">Athletics</a><a href="#admissions">Admissions</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Tradition, scholarship, and character since 1954.</h1>
+  <p class="lede">Lincoln High School prepares students for college and for life &#8212; with rigorous academics, championship athletics, and a community that knows every student by name.</p>
+  <a class="btn" href="#admissions">Apply for Admission</a>
+  <a class="btn ghost" href="#academics">Explore Academics</a>
+</section>
+
+<section class="pillars">
+  <div class="pillar" id="academics"><h3>Academics</h3><p>Twenty-two AP and honors courses, a 10:1 student-faculty ratio, and a college counseling program that starts freshman year.</p></div>
+  <div class="pillar" id="athletics"><h3>Athletics</h3><p>Fourteen varsity programs and eleven regional championships in the last decade. Every Lion competes, on the field or behind the team.</p></div>
+  <div class="pillar" id="admissions"><h3>Admissions &amp; Aid</h3><p>Admission is need-blind, and tuition assistance is available through our scholarship partners for every qualifying family.</p></div>
+</section>
+
+<section class="band">
+  <div><b>640</b><span>students, grades 9&#8211;12</span></div>
+  <div><b>98%</b><span>four-year college placement</span></div>
+  <div><b>71</b><span>years of Lincoln Lions</span></div>
+</section>
+
+<footer>
+  <span>&copy; 2026 Lincoln High School</span>
+  <span>A fictional demonstration school.</span>
+</footer>
+</body>
+</html>

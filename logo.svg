@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="116" viewBox="0 0 440 116">
+  <g>
+    <path d="M58 10 L98 24 L98 62 C98 84 80 98 58 106 C36 98 18 84 18 62 L18 24 Z" fill="#d97706"/>
+    <path d="M58 18 L90 29 L90 61 C90 79 75 91 58 98 C41 91 26 79 26 61 L26 29 Z" fill="#1e3a8a"/>
+    <text x="58" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#f8fafc">L</text>
+  </g>
+  <text x="120" y="50" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#f8fafc">Lincoln High School</text>
+  <text x="121" y="82" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" letter-spacing="4" fill="#d97706">HOME OF THE LIONS</text>
+</svg>
